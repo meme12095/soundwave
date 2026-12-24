@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Soundwave Audiobook Player</title>
+<meta name="description" content="Privacy policy for Soundwave Audiobook Player by Waldner Works. The app is fully offline, has no internet permission, and collects and shares no data.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #eef4fb;
+    --card: #ffffff;
+    --text: #14273d;
+    --muted: #4a6076;
+    --accent: #0b6bcb;
+    --accent-soft: #dbeafe;
+    --border: #c3d6ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a1626;
+      --card: #10233c;
+      --text: #e6f0fa;
+      --muted: #a8bfd6;
+      --accent: #4cc3ff;
+      --accent-soft: #16324f;
+      --border: #24466b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1rem 3rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2rem 2.25rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 0.375rem solid var(--accent);
+    border-radius: 0.75rem;
+  }
+  @media (max-width: 36rem) {
+    main { padding: 1.5rem 1.25rem; }
+  }
+  h1 {
+    margin: 0 0 0.75rem;
+    font-size: 1.75rem;
+    line-height: 1.25;
+    color: var(--accent);
+  }
+  h2 {
+    margin: 1.75rem 0 0.5rem;
+    font-size: 1.2rem;
+    line-height: 1.35;
+  }
+  p, ul { margin: 0.5rem 0; }
+  ul { padding-left: 1.4rem; }
+  li { margin: 0.3rem 0; }
+  .meta {
+    margin: 0 0 1.25rem;
+    padding: 0.75rem 1rem;
+    background: var(--accent-soft);
+    border-radius: 0.5rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .meta p { margin: 0.15rem 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.92em;
+    overflow-wrap: anywhere;
+  }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy — Soundwave Audiobook Player</h1>
+  <div class="meta">
+    <p><em>Last updated: 2026-12-22. Package: <code>com.waldnerworks.soundwave</code>.</em></p>
+    <p><em>Developer: Waldner Works.</em></p>
+    <p><em>Copyright © 2026 Waldner Works.</em></p>
+  </div>
+
+  <h2>The short version</h2>
+  <p>Soundwave collects no data, shares no data, and sends nothing anywhere.
+  The app has <strong>no internet permission</strong>, so it cannot contact any
+  server — ours or anyone else's.</p>
+
+  <h2>What the app does</h2>
+  <p>Soundwave plays audiobook files that already exist on your device. On
+  first run you pick a folder using Android's built-in folder picker (Storage
+  Access Framework). The app can then read audio files <strong>only inside the
+  folder(s) you picked</strong>. It cannot browse the rest of your storage, and
+  you can revoke that access at any time in Android Settings → Apps →
+  Soundwave, or by removing the folder inside the app.</p>
+
+  <h2>Data collected or shared</h2>
+  <p>None. Specifically:</p>
+  <ul>
+    <li>No personal information is collected.</li>
+    <li>No account, sign-in, or registration exists.</li>
+    <li>No advertising, analytics, crash-reporting, or tracking software is
+    included, and no third-party SDKs are bundled.</li>
+    <li>No data is shared with or sold to anyone.</li>
+    <li>The app declares no <code>INTERNET</code> permission and makes no
+    network requests.</li>
+  </ul>
+
+  <h2>Data stored on your device</h2>
+  <p>To work as a player, Soundwave stores the following <strong>only on your
+  device</strong>, in the app's private storage:</p>
+  <ul>
+    <li>The folder(s) you picked and a list of the audiobook files found there
+    (titles/authors read from the files' own tags, cover art embedded in
+    them).</li>
+    <li>Your listening progress (position in each book), bookmarks and
+    markers, and your listening history.</li>
+    <li>Your listening statistics (such as time listened), playback speed,
+    sleep-timer and other settings.</li>
+  </ul>
+  <p>None of this is sent to the developer or anyone else. The only way any of
+  it leaves the app's private storage is if you export a backup yourself, as
+  described below.</p>
+  <p>Deleting the on-device data is entirely in your control: clear the app's
+  data in Android Settings, or uninstall the app — either removes everything
+  Soundwave stored on the device. Your audiobook files themselves are never
+  modified or deleted by Soundwave.</p>
+
+  <h2>Backup export and import</h2>
+  <p>Soundwave lets you export a backup of your Soundwave data (such as your
+  progress, bookmarks and settings) to a file, and import such a backup back
+  into the app. Both actions happen only when you start them, and both use
+  Android's file picker: you choose where the exported file is written and
+  which file is imported. The developer receives nothing — there is no server
+  involved, and the app has no internet permission with which to send a backup
+  anywhere.</p>
+  <p>An exported backup file is yours: it stays wherever you saved it until
+  you delete it, and clearing the app's data or uninstalling the app does not
+  delete backup files you exported. Anyone who can read a backup file you
+  exported can read the Soundwave data in it, so keep it somewhere you
+  trust.</p>
+
+  <h2>Permissions and why they exist</h2>
+  <p>Soundwave requests only these permissions:</p>
+  <ul>
+    <li><strong>Foreground service / media playback + notifications</strong>
+    (<code>FOREGROUND_SERVICE</code>,
+    <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>,
+    <code>POST_NOTIFICATIONS</code>): so playback keeps going with the screen
+    off, with play/pause controls in the notification.</li>
+    <li><strong>Wake lock</strong> (<code>WAKE_LOCK</code>): so playback is not
+    interrupted while a book is playing.</li>
+  </ul>
+  <p>No location, contacts, camera, microphone, or broad storage permission is
+  requested. Folder and backup-file access comes only from the Android picker
+  described above.</p>
+
+  <h2>Children</h2>
+  <p>Soundwave is a general-audience audiobook player and is not directed at
+  children. It collects no data from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If a future version ever changes any of the above, this policy will be
+  updated before that version is released, and the “Last updated” date will
+  change.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy:
+  <a href="mailto:percyjacksonlightning57@gmail.com">percyjacksonlightning57@gmail.com</a></p>
+</main>
+</body>
+</html>
